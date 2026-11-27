@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node / React
+node_modules/
+dist/
+
+# Secrets and local config
+.env
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
