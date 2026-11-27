@@ -1,3 +1,3 @@
 # TaskFlow
 
-Yap yap yap
+Learning Python, React and Postgres
